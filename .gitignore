@@ -33,3 +33,4 @@ coverage/
 .obsidian/
 Icon?
 .DS_Store
+!.obsidian/app.json
